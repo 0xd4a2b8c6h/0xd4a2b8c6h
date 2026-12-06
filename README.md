@@ -1,16 +1,22 @@
-## Hi there 👋
+- 👋 Hi, I’m @0xd4a2b8c6h
+- 👀💗 <h1 align="center">ABOUT ME</h1>
+<p align="center">
+    <img src="sleepy-anime-girl.gif">
+  <br><br>
+</p>
 
-<!--
-**0xd4a2b8c6h/0xd4a2b8c6h** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+```python
+class NEURAL:
+    def __mylife__(self):
+        self.age = 18
+        self.gender = "female"
+        self.country = "Italy"
+        self.hobby = "coding"
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+    def __coding__(self):
+        self.env = ["vscode"," pycharm"]
+        self.langs = {
+            "expert": ["python","rust"],
+            "learning": ["javascript","go"]}
+```
+![Footer](./ymd730oe6vnc1.gif)
